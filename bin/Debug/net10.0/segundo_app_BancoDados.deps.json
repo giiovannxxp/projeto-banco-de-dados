@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "segundo_app_BancoDados/1.0.0": {
+        "runtime": {
+          "segundo_app_BancoDados.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "segundo_app_BancoDados/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
